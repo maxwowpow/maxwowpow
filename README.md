@@ -18,7 +18,7 @@
 
 - ⚡ If you reading this - you're already awesome.
 
-- 🌱 Interested in SaaS, Networking, Virtualization, Process Integration, Automation, Scripting, Microservices, APIs, DevOps? Then here's your guy for connections of any kind 💙.
+- 🌱 Interested in Datacenter Engineering, Distributes systems, SaaS, Networking, Virtualization, Process Integration, Automation, Scripting, Microservices, Telegram Bots, APIs, DevOps? Then here's your guy for connections of any kind 💙.
 
 - 😄 Philosophy: modern development is just writing code quickly, preferably without over-engineering and learning up-to-date tools while they **are being born**.
 
